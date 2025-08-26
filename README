@@ -1,0 +1,49 @@
+# LinkedIn Clone (Bootstrap 4.6)
+
+Bu proje, LinkedIn ana sayfa görünümünün **HTML, CSS ve Bootstrap 4.6** kullanılarak hazırlanmış bir klonudur.  
+Amaç: Bootstrap grid yapısını, responsive tasarım mantığını ve bileşenleri öğrenmek.
+
+---
+
+##  Özellikler
+- **Navbar**: LinkedIn tarzı üst menü (logo, arama çubuğu, ikonlar, profil resmi).  
+- **Sol Panel**: Profil kartı, sayfalar, etiketler.  
+- **Orta Panel**: Gönderi başlatma kutusu + gönderi kartları (profil foto, içerik, butonlar).  
+- **Sağ Panel**: Takip edilebilecek firmalar, popüler eğitimler, footer linkleri.  
+- **Mesajlaşma Çubuğu**: Sağ alt köşede sabit, LinkedIn mesajlaşma görünümü.
+
+---
+
+## Kullanılan Teknolojiler
+- **HTML5**
+- **CSS3**
+- **Bootstrap 4.6**
+- **Font Awesome (ikonlar için)**
+
+---
+
+## 📌 Yapılan Düzenlemeler
+- Navbar ortalandı, arama çubuğu sola, menüler sağa alındı.  
+- Sol, orta ve sağ paneller Bootstrap grid sistemiyle hizalandı.  
+- Butonlara Bootstrap’in `btn-outline-*` sınıfları uygulandı.  
+- Input alanlarına ikonlar eklendi (`background-image`).  
+- Kart yapıları LinkedIn görünümüne uygun hale getirildi.  
+- Paneller arası boşluklar CSS ile düzenlendi.  
+- Responsive denemeleri yapıldı.
+
+---
+
+## ⚠️ Notlar
+- **Responsive yapı**: Küçük ekranlarda paneller alt alta geliyor. Büyük ekranda ise içerik ortalanıyor.  
+  Ancak tablet boyutunda (ör. iPad) bazı hizalama sorunları devam ediyor.  
+- Daha iyi bir responsive deneyimi için grid oranlarının tekrar gözden geçirilmesi gerekiyor.  
+
+---
+
+---
+
+## 👩‍💻 Geliştiren
+**Hanife Alay**  
+
+Yardımcı kaynak 
+ChatGbt
